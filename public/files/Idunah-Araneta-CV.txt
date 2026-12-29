@@ -1,0 +1,50 @@
+IDUNAH JOAN ARANETA
+Senior Frontend Engineer, United Kingdom (remote or hybrid)
+jojoannaraneta@gmail.com
+ijoannaraneta.github.io
+linkedin.com/in/idunaharaneta
+github.com/ijoannaraneta
+
+SUMMARY
+Senior Frontend Engineer with around 6 years of commercial experience across product, agency and fully remote teams. At Thrive Learning I own frontend delivery for the Content squad, look after a legacy application and build internal tools. My main tools are React, TypeScript and Next.js. I care about clean architecture, good test setup and user experience, and I enjoy mentoring and taking on leadership work when a team needs it.
+
+EXPERIENCE
+
+Senior Software Engineer, Thrive Learning
+Jun 2024 to present
+Remote. Main frontend engineer in the Content squad of Thrive, a learning platform (LXP) used by enterprise organisations.
+- Led frontend work on a quiz and assessment feature for a major enterprise client, from research and UX decisions through to build and release.
+- Led the Content UI uplift, modernising screens for consistency and accessibility.
+- Own a legacy frontend application, keeping it stable while upgrading its dependencies.
+- Built a mock-based test setup for the frontend, so engineers can test without live back-end services.
+- Built an automated changelog and a Slack bot, giving product and support teams a clear view of what has shipped.
+- Handled production support and fixed customer-reported issues for enterprise clients, working closely with Support and Customer Success teams.
+- Mentored a new junior developer and coached a QA engineer moving into frontend development, through pairing, code reviews and onboarding docs.
+
+Front End Developer, DeeperThanBlue
+Jul 2022 to Sep 2023
+Sheffield (hybrid)
+- Key developer on a headless commerce MVP built with BigCommerce, Next.js and Redux.
+- Delivered React and Next.js frontends for client projects as part of an outsourced development team, often on fixed agency deadlines.
+- Worked across design, back-end and project management to turn client requirements into finished, tested features.
+
+Junior Web Developer, Simwood
+Jan 2020 to Mar 2022
+Birmingham (remote)
+- Built a reusable React and TypeScript component library, documented in Storybook and used across internal apps.
+- Moved a PHP application to React, making it easier to maintain and extend.
+- Maintained and improved internal tools used every day by the support team.
+- Worked fully remotely from Asia during UK core hours, with clear written communication across time zones.
+
+EDUCATION
+
+BSc Applied Software Engineering, Cardiff University
+2016 to 2019
+- Delivered client-facing software projects to tight deadlines, with demos to stakeholders every two weeks.
+- Worked with React, React Native, Python, Java, MySQL, Git and DevOps practices.
+
+SKILLS
+Frontend: React, Next.js, TypeScript, JavaScript, HTML, CSS, Redux, Storybook
+Testing and tooling: Jest, React Testing Library, API mocking, Node.js, Git, CI/CD
+APIs and platforms: GraphQL, REST, BigCommerce (headless), Slack API
+Ways of working: Agile/Scrum, code review, mentoring, technical documentation, working with stakeholders
